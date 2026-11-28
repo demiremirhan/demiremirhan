@@ -1,7 +1,7 @@
 # Hi, I'm Emirhan 👋
 
-**QA Automation Engineer / SDET** based in Wuppertal, Germany.  
-4+ years of experience building test automation frameworks for banking and fintech — Garanti BBVA & Akbank.
+**QA Engineer – Test Analysis & Automation** based in Wuppertal, Germany.  
+4 years of experience in banking QA at Garanti BBVA & Akbank: turning requirements into test strategies, catching critical defects before go-live, and building test automation where there was none.
 
 ---
 
@@ -12,36 +12,39 @@
 ![REST Assured](https://img.shields.io/badge/REST%20Assured-005F9E?style=flat)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
 ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![SoapUI](https://img.shields.io/badge/SoapUI-6DB33F?style=flat)
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat&logo=apachejmeter&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 
 ---
 
 ## 🚀 Featured Project
 
-### [test-automation-framework](https://github.com/demiremirhan/test-automation-framework)
-Multi-module Maven project demonstrating production-grade QA automation practices.
+### [qa-automation-showcase](https://github.com/demiremirhan/qa-automation-showcase)
+E-commerce test framework covering three layers – API, UI and database – in one multi-module Maven project (JDK 21).
 
-- ✅ **API Tests** — REST Assured + JUnit 5 targeting DummyJSON API
-- ✅ **UI Tests** — Selenium WebDriver with Page Object Model
-- ✅ **CI/CD** — GitHub Actions pipeline with Allure reports published to GitHub Pages
-- ✅ **Docker** — Selenium Grid via Docker Compose
-- 🔄 **BDD** — planned
+- ✅ **UI Tests** – login, cart and checkout flows on a demo web shop with Selenium WebDriver and Page Object Model
+- ✅ **API Tests** – product API tests with REST Assured + JUnit 5 (DummyJSON)
+- ✅ **DB Tests** – product and order data validation in PostgreSQL via Testcontainers
+- ✅ **CI/CD** – parallel API, UI and DB jobs in GitHub Actions, Selenium Grid on Docker Compose
+- ✅ **Reporting** – Allure reports published to GitHub Pages
 
-📊 [Live Allure Report](https://demiremirhan.github.io/test-automation-framework)
+📊 [Live Allure Report](https://demiremirhan.com/test-automation-framework/)
 
 ---
 
 ## 📌 About Me
 
-- 🎓 M.Sc. Industrial Engineering (IT & Digitalization) — Bergische Universität Wuppertal (in progress)
-- 🏦 Previously: Testinium Teknoloji → consulting for Garanti BBVA & Akbank
-- 📜 ISTQB CTFL certified
-- 🇩🇪 Based in Germany — EU Blue Card eligible (§18g AufenthG)
+- 🏦 Software Test Engineer at Testinium Teknoloji (2021–2025) – QA consultant for Garanti BBVA & Akbank
+- 🎓 M.Sc. Industrial Engineering – IT and Digitalization, Bergische Universität Wuppertal (in progress)
+- 📜 ISTQB Certified Tester Foundation Level (CTFL)
+- 🗣️ German C1 (telc) · English · Turkish (native)
+- 🇩🇪 Based in Germany – no relocation needed, EU Blue Card eligible
 
 ---
 
